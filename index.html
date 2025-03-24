@@ -1,0 +1,564 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Medical Advisory Board - Agentic System</title>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-gray-900 text-gray-100 min-h-screen">
+    <nav class="bg-gray-800 p-4">
+        <div class="container mx-auto flex justify-between items-center">
+            <h1 class="text-2xl font-bold"><i class="fas fa-users-medical mr-2"></i>Agentic AdBoard Platform</h1>
+            <div class="flex items-center">
+                <div class="text-sm text-gray-400 mr-6">AI-driven advisory board simulation</div>
+                <ul class="flex space-x-6">
+                    <li><a href="#overview" class="text-gray-300 hover:text-white">Overview</a></li>
+                    <li><a href="#adboard-process" class="text-gray-300 hover:text-white">AdBoard Process</a></li>
+                    <li><a href="#agent-orchestration" class="text-gray-300 hover:text-white">Agent Orchestration</a></li>
+                    <li><a href="#implementation" class="text-gray-300 hover:text-white">Implementation</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Platform Overview Banner -->
+    <section class="bg-gradient-to-r from-purple-900 to-indigo-900 py-10">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col md:flex-row items-center">
+                <div class="w-full">
+                    <h2 class="text-3xl font-bold mb-4">Agentic AdBoard Platform</h2>
+                    <p class="text-xl mb-6">AI-driven simulation of medical advisory boards with digital twins of KOLs</p>
+                    
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mb-6">
+                        <div class="bg-purple-800 bg-opacity-50 p-4 rounded-lg">
+                            <h3 class="font-bold text-lg">Current Process Cost</h3>
+                            <p class="text-3xl font-bold">$50K-100K</p>
+                            <p class="text-sm text-gray-300">per session</p>
+                        </div>
+                        <div class="bg-purple-800 bg-opacity-50 p-4 rounded-lg">
+                            <h3 class="font-bold text-lg">GenAI Process Cost</h3>
+                            <p class="text-3xl font-bold">$20K-40K</p>
+                            <p class="text-sm text-gray-300">per session</p>
+                        </div>
+                        <div class="bg-purple-800 bg-opacity-50 p-4 rounded-lg">
+                            <h3 class="font-bold text-lg">Time Savings</h3>
+                            <p class="text-3xl font-bold">70%</p>
+                            <p class="text-sm text-gray-300">reduction in planning time</p>
+                        </div>
+                    </div>
+
+                    <div class="bg-purple-800 bg-opacity-50 p-4 rounded-lg">
+                        <h3 class="font-bold mb-2">Why Advisory Boards Matter</h3>
+                        <p class="text-sm">Advisory boards gather key opinion leaders (KOLs) to provide strategic guidance on therapeutic areas, clinical development, and market access strategies. They help shape product development, medical education, and market positioning.</p>
+                        <h4 class="font-bold mt-2 mb-1">Medical Affairs: The Orchestrator</h4>
+                        <p class="text-sm">Medical Affairs teams facilitate the exchange between internal stakeholders and external experts, ensuring insights are captured and translated into actionable strategies across the organization.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <main class="container mx-auto p-6">
+        <section id="agent-orchestration" class="mb-12">
+            <h2 class="text-xl font-bold mb-6">Agentic AdBoard Orchestration</h2>
+            
+            <div class="bg-gray-800 p-6 rounded-lg">
+                <!-- Condensed Visualization with Side-by-Side Layout -->
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <!-- Left: Simple Visual Representation -->
+                    <div class="bg-white border border-gray-300 rounded-lg p-4">
+                        <h3 class="text-xl font-bold text-purple-900 mb-3 text-center">Multi-Agent System Flow</h3>
+                        
+                        <!-- Simple Flow Diagram -->
+                        <div class="relative h-full flex flex-col items-center justify-center p-4">
+                            <!-- Digital KOL Twins at the top -->
+                            <div class="flex items-center mb-4 w-full justify-center">
+                                <div class="bg-yellow-100 p-2 rounded-lg text-yellow-900 text-sm text-center w-3/4">
+                                    <strong>Digital KOL Twins</strong>
+                                    <div class="flex justify-center space-x-2 mt-1">
+                                        <div class="w-6 h-6 bg-yellow-500 rounded-full flex items-center justify-center">
+                                            <i class="fas fa-user-md text-xs text-white"></i>
+                                        </div>
+                                        <div class="w-6 h-6 bg-yellow-500 rounded-full flex items-center justify-center">
+                                            <i class="fas fa-user-md text-xs text-white"></i>
+                                        </div>
+                                        <div class="w-6 h-6 bg-yellow-500 rounded-full flex items-center justify-center">
+                                            <i class="fas fa-user-md text-xs text-white"></i>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <!-- Input -->
+                            <div class="flex items-center mb-4 w-full justify-between">
+                                <div class="bg-blue-100 p-2 rounded-lg text-blue-900 text-sm text-center w-1/3">
+                                    <strong>Stakeholder Inputs</strong>
+                                </div>
+                                <svg class="w-6 h-6 text-gray-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path>
+                                </svg>
+                                <div class="bg-pink-100 p-2 rounded-lg text-pink-900 text-sm text-center w-1/3">
+                                    <strong>Advisory Goal</strong>
+                                </div>
+                            </div>
+                            
+                            <!-- Main Agent System -->
+                            <div class="border-2 border-purple-500 rounded-lg p-3 mb-4 w-full">
+                                <h4 class="text-purple-900 font-bold text-center mb-2">Core Agent System</h4>
+                                
+                                <!-- Agent Grid -->
+                                <div class="grid grid-cols-2 gap-2 mb-3">
+                                    <div class="bg-purple-100 p-2 rounded text-sm text-purple-900 text-center">Moderator</div>
+                                    <div class="bg-purple-100 p-2 rounded text-sm text-purple-900 text-center">Generation</div>
+                                    <div class="bg-purple-100 p-2 rounded text-sm text-purple-900 text-center">Review</div>
+                                    <div class="bg-purple-100 p-2 rounded text-sm text-purple-900 text-center">Meta-Review</div>
+                                </div>
+                                
+                                <!-- Tournament -->
+                                <div class="bg-blue-100 p-2 rounded text-sm text-blue-900 text-center mb-3">
+                                    <strong>Ranking Tournament</strong>
+                                    <div class="flex justify-center mt-1">
+                                        <div class="w-5 h-5 bg-blue-500 rounded-full flex items-center justify-center animate-spin-slow">
+                                            <svg class="w-3 h-3 text-white" fill="currentColor" viewBox="0 0 20 20">
+                                                <path fill-rule="evenodd" d="M4 2a1 1 0 011 1v2.101a7.002 7.002 0 0111.601 2.566 1 1 0 11-1.885.666A5.002 5.002 0 005.999 7H9a1 1 0 010 2H4a1 1 0 01-1-1V3a1 1 0 011-1zm.008 9.057a1 1 0 011.276.61A5.002 5.002 0 0014.001 13H11a1 1 0 110-2h5a1 1 0 011 1v5a1 1 0 11-2 0v-2.101a7.002 7.002 0 01-11.601-2.566 1 1 0 01.61-1.276z" clip-rule="evenodd"></path>
+                                            </svg>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <!-- Evolution -->
+                                <div class="bg-teal-100 p-2 rounded text-sm text-teal-900 text-center">
+                                    <strong>Evolution & Refinement</strong>
+                                </div>
+                            </div>
+                            
+                            <!-- Stakeholder Agents -->
+                            <div class="flex items-center justify-between w-full mb-4">
+                                <div class="bg-red-100 p-2 rounded-lg text-red-900 text-xs text-center w-1/5">
+                                    Medical<br>Affairs
+                                </div>
+                                <div class="bg-red-100 p-2 rounded-lg text-red-900 text-xs text-center w-1/5">
+                                    Clinical<br>Dev
+                                </div>
+                                <div class="bg-red-100 p-2 rounded-lg text-red-900 text-xs text-center w-1/5">
+                                    Regulatory
+                                </div>
+                                <div class="bg-red-100 p-2 rounded-lg text-red-900 text-xs text-center w-1/5">
+                                    Market<br>Access
+                                </div>
+                            </div>
+                            
+                            <!-- Output -->
+                            <div class="bg-green-100 p-2 rounded-lg text-green-900 text-sm text-center w-2/3">
+                                <strong>Final AdBoard Insights</strong>
+                                <svg class="w-4 h-4 mx-auto mt-1 text-green-700" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M4 4a2 2 0 012-2h4.586A2 2 0 0112 2.586L15.414 6A2 2 0 0116 7.414V16a2 2 0 01-2 2H6a2 2 0 01-2-2V4zm2 6a1 1 0 011-1h6a1 1 0 110 2H7a1 1 0 01-1-1zm1 3a1 1 0 100 2h6a1 1 0 100-2H7z" clip-rule="evenodd"></path>
+                                </svg>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Right: Role Explanations -->
+                    <div class="bg-gray-700 p-4 rounded-lg">
+                        <h3 class="text-xl font-bold mb-3">Agent Roles & Functions</h3>
+                        
+                        <div class="space-y-3">
+                            <!-- Digital KOL Twins -->
+                            <div class="border-l-4 border-yellow-500 pl-3">
+                                <h4 class="font-bold text-yellow-300">Digital KOL Twins</h4>
+                                <p class="text-sm text-gray-300">AI-driven virtual representations of Key Opinion Leaders with specialized expertise, built from their publication history, known positions, and clinical focus areas.</p>
+                            </div>
+                            
+                            <!-- Stakeholder Input -->
+                            <div class="border-l-4 border-blue-500 pl-3">
+                                <h4 class="font-bold text-blue-300">Stakeholder Inputs</h4>
+                                <p class="text-sm text-gray-300">Medical Affairs, Clinical Development, Market Access, and Regulatory teams define strategic objectives and provide context.</p>
+                            </div>
+                            
+                            <!-- Moderator Agent -->
+                            <div class="border-l-4 border-purple-500 pl-3">
+                                <h4 class="font-bold text-purple-300">Moderator Agent</h4>
+                                <p class="text-sm text-gray-300">Coordinates overall AdBoard simulation and facilitates interaction between Digital KOL twins and specialized agents.</p>
+                            </div>
+                            
+                            <!-- Generation + Review -->
+                            <div class="border-l-4 border-purple-500 pl-3">
+                                <h4 class="font-bold text-purple-300">Generation & Review Agents</h4>
+                                <p class="text-sm text-gray-300">Creates expert perspectives based on clinical evidence synthesis and validates scientific accuracy, regulatory compliance.</p>
+                            </div>
+                            
+                            <!-- Tournament System -->
+                            <div class="border-l-4 border-blue-500 pl-3">
+                                <h4 class="font-bold text-blue-300">Ranking Tournament</h4>
+                                <p class="text-sm text-gray-300">Expert perspectives compete in tournament brackets with cross-functional scoring to identify strongest insights.</p>
+                            </div>
+                            
+                            <!-- Evolution & Meta-Review -->
+                            <div class="border-l-4 border-teal-500 pl-3">
+                                <h4 class="font-bold text-teal-300">Evolution & Meta-Review</h4>
+                                <p class="text-sm text-gray-300">Refines insights, develops message hierarchy, and cross-checks for consistency across scientific pillars.</p>
+                            </div>
+                            
+                            <!-- Specialized Agents -->
+                            <div class="border-l-4 border-red-500 pl-3">
+                                <h4 class="font-bold text-red-300">Specialized Stakeholder Agents</h4>
+                                <p class="text-sm text-gray-300">Medical Affairs, Clinical Development, Regulatory, Market Access, and External KOL agents provide domain-specific expertise.</p>
+                            </div>
+                            
+                            <!-- Outputs -->
+                            <div class="border-l-4 border-green-500 pl-3">
+                                <h4 class="font-bold text-green-300">Final Outputs</h4>
+                                <p class="text-sm text-gray-300">The final insights incorporate all stakeholder inputs and are ready for implementation across medical communications.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="text-center text-sm text-gray-400 mt-4">
+                    <p>The agentic system orchestrates digital KOLs to generate insights comparable to traditional advisory boards at reduced cost and time.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="adboard-process" class="mb-12">
+            <h2 class="text-xl font-bold mb-6">AdBoard Development Process</h2>
+            <div class="bg-gray-800 p-6 rounded-lg">
+                <div class="flex flex-col md:flex-row mb-4">
+                    <div class="w-full md:w-1/2 pr-0 md:pr-4 mb-4 md:mb-0">
+                        <h3 class="text-lg font-semibold mb-3">AdBoard Process Steps</h3>
+                        <div class="bg-blue-800 bg-opacity-30 p-3 rounded-lg mb-3">
+                            <h4 class="font-medium mb-2">1. KOL Profile Development</h4>
+                            <p>Creation of digital KOL twins based on specialties, clinical focus, publication history, and known perspectives.</p>
+                        </div>
+                        <div class="bg-blue-800 bg-opacity-30 p-3 rounded-lg mb-3">
+                            <h4 class="font-medium mb-2">2. Discussion Guide Creation</h4>
+                            <p>Development of structured discussion topics and questions to guide the advisory board conversation.</p>
+                        </div>
+                        <div class="bg-blue-800 bg-opacity-30 p-3 rounded-lg mb-3">
+                            <h4 class="font-medium mb-2">3. Simulated Discussion</h4>
+                            <p>Multi-agent facilitated conversation between digital KOLs, addressing key topics with realistic debate and insights.</p>
+                        </div>
+                        <div class="bg-blue-800 bg-opacity-30 p-3 rounded-lg">
+                            <h4 class="font-medium mb-2">4. Insight Extraction & Reporting</h4>
+                            <p>Analysis of discussion, ranking of key insights, and development of actionable recommendations.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="w-full md:w-1/2">
+                        <h3 class="text-lg font-semibold mb-3">Ranking Criteria</h3>
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                            <div class="bg-blue-800 bg-opacity-30 p-3 rounded-lg">
+                                <h4 class="font-medium mb-2">Scientific Validity</h4>
+                                <p>Degree to which the insight is supported by robust scientific evidence and aligns with current medical understanding.</p>
+                                <div class="w-full bg-gray-200 rounded-full h-2.5 mb-1 mt-2">
+                                    <div class="bg-blue-500 h-2.5 rounded-full" style="width: 85%"></div>
+                                </div>
+                            </div>
+                            <div class="bg-blue-800 bg-opacity-30 p-3 rounded-lg">
+                                <h4 class="font-medium mb-2">Clinical Relevance</h4>
+                                <p>Impact on clinical practice and patient management, including applicability across different healthcare settings.</p>
+                                <div class="w-full bg-gray-200 rounded-full h-2.5 mb-1 mt-2">
+                                    <div class="bg-blue-500 h-2.5 rounded-full" style="width: 75%"></div>
+                                </div>
+                            </div>
+                            <div class="bg-blue-800 bg-opacity-30 p-3 rounded-lg">
+                                <h4 class="font-medium mb-2">Strategic Alignment</h4>
+                                <p>Consistency with organizational priorities and long-term scientific vision while maintaining ethical standards.</p>
+                                <div class="w-full bg-gray-200 rounded-full h-2.5 mb-1 mt-2">
+                                    <div class="bg-blue-500 h-2.5 rounded-full" style="width: 90%"></div>
+                                </div>
+                            </div>
+                            <div class="bg-blue-800 bg-opacity-30 p-3 rounded-lg">
+                                <h4 class="font-medium mb-2">Implementation Feasibility</h4>
+                                <p>Practicality of implementation considering resources, regulatory constraints, and stakeholder readiness.</p>
+                                <div class="w-full bg-gray-200 rounded-full h-2.5 mb-1 mt-2">
+                                    <div class="bg-blue-500 h-2.5 rounded-full" style="width: 70%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="implementation" class="mb-12">
+            <h2 class="text-xl font-bold mb-6">Implementation Considerations</h2>
+            <div class="bg-gray-800 p-6 rounded-lg">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-4">
+                    <div class="bg-blue-800 bg-opacity-30 p-4 rounded-lg">
+                        <h3 class="text-lg font-semibold mb-3">Key Benefits</h3>
+                        <ul class="list-disc pl-5 space-y-2">
+                            <li>24/7 availability for on-demand advisory input</li>
+                            <li>Dramatic cost reduction compared to live events</li>
+                            <li>Ability to test multiple discussion scenarios rapidly</li>
+                            <li>Elimination of scheduling and travel logistics</li>
+                            <li>Increased diversity of perspectives by scaling digital KOLs</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="bg-blue-800 bg-opacity-30 p-4 rounded-lg">
+                        <h3 class="text-lg font-semibold mb-3">Integration Plan</h3>
+                        <ul class="list-disc pl-5 space-y-2">
+                            <li>Pilot program with historical KOL perspectives</li>
+                            <li>Hybrid approach combining digital and real-world KOLs</li>
+                            <li>Training program for Medical Affairs teams</li>
+                            <li>Integration with existing Medical Information systems</li>
+                            <li>Continuous improvement based on comparison with real KOLs</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="bg-blue-800 bg-opacity-30 p-4 rounded-lg mb-4">
+                    <h3 class="text-lg font-semibold mb-3">Implementation Timeline</h3>
+                    <div class="relative">
+                        <div class="absolute h-full w-1 bg-blue-600 left-[15px] top-0 rounded-full"></div>
+                        
+                        <div class="ml-8 mb-4 relative">
+                            <div class="absolute w-7 h-7 bg-blue-500 rounded-full -left-10 flex items-center justify-center">
+                                <span class="text-white font-bold">1</span>
+                            </div>
+                            <h4 class="font-medium">KOL Digital Twin Creation (Month 1-2)</h4>
+                            <p class="text-gray-300 mt-1">Development of initial KOL profiles from published literature and historical advisory board minutes</p>
+                        </div>
+                        
+                        <div class="ml-8 mb-4 relative">
+                            <div class="absolute w-7 h-7 bg-blue-500 rounded-full -left-10 flex items-center justify-center">
+                                <span class="text-white font-bold">2</span>
+                            </div>
+                            <h4 class="font-medium">Pilot Testing (Month 3-4)</h4>
+                            <p class="text-gray-300 mt-1">Initial simulations with comparison to historical advisory board outcomes</p>
+                        </div>
+                        
+                        <div class="ml-8 mb-4 relative">
+                            <div class="absolute w-7 h-7 bg-blue-500 rounded-full -left-10 flex items-center justify-center">
+                                <span class="text-white font-bold">3</span>
+                            </div>
+                            <h4 class="font-medium">Expanded Implementation (Month 5-6)</h4>
+                            <p class="text-gray-300 mt-1">Scaling to multiple therapeutic areas and expanding KOL digital twin database</p>
+                        </div>
+                        
+                        <div class="ml-8 relative">
+                            <div class="absolute w-7 h-7 bg-blue-500 rounded-full -left-10 flex items-center justify-center">
+                                <span class="text-white font-bold">4</span>
+                            </div>
+                            <h4 class="font-medium">Full Integration (Month 7+)</h4>
+                            <p class="text-gray-300 mt-1">Routine use for pre-testing advisory board discussion guides and supplementing live meetings</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-blue-800 bg-opacity-30 p-4 rounded-lg">
+                    <h3 class="text-lg font-semibold mb-3">Success Metrics</h3>
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                        <div class="bg-gray-800 bg-opacity-70 p-3 rounded-lg text-center">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-10 w-10 mx-auto mb-2 text-blue-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z" />
+                            </svg>
+                            <h4 class="font-medium">Cost Efficiency</h4>
+                            <p class="text-sm text-gray-300 mt-1">60% reduction in AdBoard expenses</p>
+                        </div>
+                        
+                        <div class="bg-gray-800 bg-opacity-70 p-3 rounded-lg text-center">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-10 w-10 mx-auto mb-2 text-blue-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+                            </svg>
+                            <h4 class="font-medium">Time Efficiency</h4>
+                            <p class="text-sm text-gray-300 mt-1">70% faster insight generation</p>
+                        </div>
+                        
+                        <div class="bg-gray-800 bg-opacity-70 p-3 rounded-lg text-center">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-10 w-10 mx-auto mb-2 text-blue-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+                            </svg>
+                            <h4 class="font-medium">Insight Quality</h4>
+                            <p class="text-sm text-gray-300 mt-1">90% correlation with real KOL insights</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- New Benefits Section -->
+        <section id="benefits" class="mb-12">
+            <h2 class="text-xl font-bold mb-6">Key Benefits of Digital Twin-Driven Agentic AdBoards</h2>
+            
+            <div class="bg-gray-800 p-6 rounded-lg">
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                    <!-- Benefit 1 -->
+                    <div class="bg-gray-700 rounded-lg p-5 transform transition-transform hover:scale-105">
+                        <div class="flex justify-between items-start mb-4">
+                            <div class="bg-indigo-800 rounded-full p-3">
+                                <i class="fas fa-clock text-xl text-indigo-200"></i>
+                            </div>
+                            <span class="bg-indigo-900 text-indigo-200 text-xs px-2 py-1 rounded-full">Operational</span>
+                        </div>
+                        <h3 class="font-bold text-lg mb-3">24/7 Insight Generation</h3>
+                        <p class="text-gray-300 text-sm">Digital twins of KOLs can be activated anytime, enabling teams to simulate advisory board discussions on demand—across multiple geographies, specialties, or scenarios.</p>
+                        <div class="mt-4 pt-4 border-t border-gray-600">
+                            <p class="text-xs text-indigo-300 font-medium">IMPACT:</p>
+                            <ul class="text-xs text-gray-300 mt-1 space-y-1">
+                                <li class="flex items-start">
+                                    <i class="fas fa-check text-indigo-400 mr-2 mt-0.5"></i>
+                                    <span>Always-on strategic feedback loops</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <i class="fas fa-check text-indigo-400 mr-2 mt-0.5"></i>
+                                    <span>Continuous access to simulated expert input</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <!-- Benefit 2 -->
+                    <div class="bg-gray-700 rounded-lg p-5 transform transition-transform hover:scale-105">
+                        <div class="flex justify-between items-start mb-4">
+                            <div class="bg-blue-800 rounded-full p-3">
+                                <i class="fas fa-flask text-xl text-blue-200"></i>
+                            </div>
+                            <span class="bg-blue-900 text-blue-200 text-xs px-2 py-1 rounded-full">Strategic</span>
+                        </div>
+                        <h3 class="font-bold text-lg mb-3">Scenario Testing</h3>
+                        <p class="text-gray-300 text-sm">Digital twins allow teams to test discussion guides, messages, or trial design ideas before engaging real-world experts. This helps refine the agenda and prioritize key questions.</p>
+                        <div class="mt-4 pt-4 border-t border-gray-600">
+                            <p class="text-xs text-blue-300 font-medium">IMPACT:</p>
+                            <ul class="text-xs text-gray-300 mt-1 space-y-1">
+                                <li class="flex items-start">
+                                    <i class="fas fa-check text-blue-400 mr-2 mt-0.5"></i>
+                                    <span>Increases efficiency and focus of live AdBoards</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <i class="fas fa-check text-blue-400 mr-2 mt-0.5"></i>
+                                    <span>Better use of HCP time and company resources</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <!-- Benefit 3 -->
+                    <div class="bg-gray-700 rounded-lg p-5 transform transition-transform hover:scale-105">
+                        <div class="flex justify-between items-start mb-4">
+                            <div class="bg-purple-800 rounded-full p-3">
+                                <i class="fas fa-brain text-xl text-purple-200"></i>
+                            </div>
+                            <span class="bg-purple-900 text-purple-200 text-xs px-2 py-1 rounded-full">Insights</span>
+                        </div>
+                        <h3 class="font-bold text-lg mb-3">Insight Depth & Diversity</h3>
+                        <p class="text-gray-300 text-sm">Digital twins can be built from aggregated data (past interactions, publications, preferences), providing a multi-faceted view of likely responses and perspectives.</p>
+                        <div class="mt-4 pt-4 border-t border-gray-600">
+                            <p class="text-xs text-purple-300 font-medium">IMPACT:</p>
+                            <ul class="text-xs text-gray-300 mt-1 space-y-1">
+                                <li class="flex items-start">
+                                    <i class="fas fa-check text-purple-400 mr-2 mt-0.5"></i>
+                                    <span>Uncover unseen patterns, challenges, opportunities</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <i class="fas fa-check text-purple-400 mr-2 mt-0.5"></i>
+                                    <span>Broader, data-backed scientific perspectives</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <!-- Benefit 4 -->
+                    <div class="bg-gray-700 rounded-lg p-5 transform transition-transform hover:scale-105">
+                        <div class="flex justify-between items-start mb-4">
+                            <div class="bg-green-800 rounded-full p-3">
+                                <i class="fas fa-shield-alt text-xl text-green-200"></i>
+                            </div>
+                            <span class="bg-green-900 text-green-200 text-xs px-2 py-1 rounded-full">Compliance</span>
+                        </div>
+                        <h3 class="font-bold text-lg mb-3">Reduced Compliance Burden</h3>
+                        <p class="text-gray-300 text-sm">Using simulated KOLs bypasses the need for contracts, honoraria, or scheduling live meetings—while still offering insightful, bias-aware responses within a compliant framework.</p>
+                        <div class="mt-4 pt-4 border-t border-gray-600">
+                            <p class="text-xs text-green-300 font-medium">IMPACT:</p>
+                            <ul class="text-xs text-gray-300 mt-1 space-y-1">
+                                <li class="flex items-start">
+                                    <i class="fas fa-check text-green-400 mr-2 mt-0.5"></i>
+                                    <span>Cuts down cost, time, and legal hurdles</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <i class="fas fa-check text-green-400 mr-2 mt-0.5"></i>
+                                    <span>Supports early-stage strategic thinking</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <!-- Benefit 5 -->
+                    <div class="bg-gray-700 rounded-lg p-5 transform transition-transform hover:scale-105">
+                        <div class="flex justify-between items-start mb-4">
+                            <div class="bg-rose-800 rounded-full p-3">
+                                <i class="fas fa-lightbulb text-xl text-rose-200"></i>
+                            </div>
+                            <span class="bg-rose-900 text-rose-200 text-xs px-2 py-1 rounded-full">Innovation</span>
+                        </div>
+                        <h3 class="font-bold text-lg mb-3">Future-Ready Medical Strategy</h3>
+                        <p class="text-gray-300 text-sm">Digital twin–based agentic AdBoards shift Medical Affairs toward a proactive, tech-enabled insights model. These simulations can integrate with real-world data and omnichannel plans.</p>
+                        <div class="mt-4 pt-4 border-t border-gray-600">
+                            <p class="text-xs text-rose-300 font-medium">IMPACT:</p>
+                            <ul class="text-xs text-gray-300 mt-1 space-y-1">
+                                <li class="flex items-start">
+                                    <i class="fas fa-check text-rose-400 mr-2 mt-0.5"></i>
+                                    <span>Positions Medical Affairs as a strategic innovation leader</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <i class="fas fa-check text-rose-400 mr-2 mt-0.5"></i>
+                                    <span>Enables smarter, data-driven engagement planning</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <!-- Performance Metrics -->
+                    <div class="bg-gray-700 rounded-lg p-5 transform transition-transform hover:scale-105">
+                        <div class="flex justify-between items-start mb-4">
+                            <div class="bg-amber-800 rounded-full p-3">
+                                <i class="fas fa-chart-line text-xl text-amber-200"></i>
+                            </div>
+                            <span class="bg-amber-900 text-amber-200 text-xs px-2 py-1 rounded-full">ROI</span>
+                        </div>
+                        <h3 class="font-bold text-lg mb-3">Performance Metrics</h3>
+                        <div class="space-y-3">
+                            <div>
+                                <div class="flex justify-between text-sm mb-1">
+                                    <span class="text-gray-300">Cost Reduction</span>
+                                    <span class="text-amber-300">60%</span>
+                                </div>
+                                <div class="w-full bg-gray-600 rounded-full h-2">
+                                    <div class="bg-amber-500 h-2 rounded-full" style="width: 60%"></div>
+                                </div>
+                            </div>
+                            
+                            <div>
+                                <div class="flex justify-between text-sm mb-1">
+                                    <span class="text-gray-300">Time Efficiency</span>
+                                    <span class="text-amber-300">75%</span>
+                                </div>
+                                <div class="w-full bg-gray-600 rounded-full h-2">
+                                    <div class="bg-amber-500 h-2 rounded-full" style="width: 75%"></div>
+                                </div>
+                            </div>
+                            
+                            <div>
+                                <div class="flex justify-between text-sm mb-1">
+                                    <span class="text-gray-300">Insight Quality</span>
+                                    <span class="text-amber-300">90%</span>
+                                </div>
+                                <div class="w-full bg-gray-600 rounded-full h-2">
+                                    <div class="bg-amber-500 h-2 rounded-full" style="width: 90%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/d3@7"></script>
+    <script src="visualization.js"></script>
+</body>
+</html> 
